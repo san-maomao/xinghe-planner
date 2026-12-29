@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1040" viewBox="0 0 1420 1040" role="img" aria-labelledby="title desc">
+<title id="title">星禾看板信息结构</title><desc id="desc">电脑端主图在左侧，月预算在右侧，窄屏按单列折叠，图表在预算之前。</desc>
+<defs>
+ <style>text{font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:17px;fill:#233f37}.head{font-size:27px;font-weight:700}.tag{font-weight:700;fill:#116859;font-size:18px}.note{font-size:15px;fill:#405f53}.card{fill:white;stroke:#9aafa4;stroke-width:1.3}.bar{stroke:#c9d7cd;stroke-width:10;stroke-linecap:round}.line{stroke:#518978;stroke-width:3;stroke-linecap:round;fill:none}</style>
+ <g id="slider"><path class="bar" d="M0 0h209"/><path class="line" d="M0 0h108"/><circle cx="108" r="8" stroke="#176853" stroke-width="3" fill="white"/></g>
+ <g id="goal"><rect width="270" height="129" class="card" rx="12"/><path d="M22 57h156M22 104h113" class="bar"/><rect width="230" height="7" x="17" y="76" fill="#d5ded8" rx="3"/><rect width="172" height="7" x="17" y="76" fill="#598779" rx="3"/></g>
+ <path id="chart" d="M0 72 47 81 91 59 135 67 180 41 225 23 270 42 314 53 358 16 402 37 446 34 490 1" class="line"/>
+</defs>
+<rect width="1420" height="1040" fill="#f4f6f1"/>
+<text x="50" y="53" class="head">星禾　/　年度规划看板</text><text x="50" y="92" class="tag">桌面　1440 × 900</text><text x="1015" y="92" class="tag">窄屏　390 × 844</text>
+<g transform="translate(50 116)">
+ <rect width="908" height="867" rx="22" class="card"/>
+ <text x="28" y="37">标识　　总览　/　目标　/　对比</text><text x="650" y="37">存档　　重置　　导出</text>
+ <path d="M0 58H908" stroke="#c3cec7"/>
+ <text x="30" y="100" class="head">年度目标看板　2027</text><text x="632" y="98">① 宽松　　均衡　　精简</text>
+ <rect x="28" y="128" width="852" height="120" fill="#e4eee6" rx="15"/>
+ <text x="48" y="159" class="tag">② 年度结余</text><text x="48" y="195" class="head">¥ ———</text><text x="48" y="225" class="note">结余率 / 月均</text>
+ <text x="293" y="190">年收入　　　年支出</text>
+ <path d="M534 224l84-42 50 18 61-36 117 60" fill="#c1d8c9"/><circle cx="691" cy="171" r="20" fill="#f5c477"/>
+ <rect x="28" y="271" width="550" height="254" class="card" rx="13"/><text x="48" y="308" class="tag">③ 月度预测</text><text x="288" y="308">收支走势 / 累计结余 / 明细</text>
+ <use href="#chart" x="57" y="334"/><use href="#chart" x="57" y="377" stroke-dasharray="5 5"/>
+ <path class="bar" d="M57 472h490"/><text class="note" x="57" y="505">选中月份　→　读数与明细</text>
+ <rect class="card" x="598" y="271" width="282" height="254" rx="13"/>
+ <text x="619" y="308" class="tag">④ 调整预算</text><text x="771" y="308">恢复预设</text>
+ <use href="#slider" x="632" y="349"/><use href="#slider" x="632" y="402"/><use href="#slider" x="632" y="455"/>
+ <text x="630" y="504" class="note">月预算合计　　　　¥ ———</text>
+ <text class="tag" x="28" y="567">⑤ 储蓄目标　/　余额、完成度、预计时间与分配详情</text>
+ <use href="#goal" x="28" y="585"/><use href="#goal" x="319" y="585"/><use href="#goal" x="610" y="585"/>
+ <text x="48" y="618">应急金</text><text x="339" y="618">教育金</text><text x="630" y="618">养老储备</text>
+ <text class="tag" x="28" y="756">⑥ 情景对比</text>
+ <path class="bar" d="M50 782h794M50 808h794M50 834h794"/>
+</g>
+<g transform="translate(1015 116)">
+ <rect width="350" height="867" rx="25" class="card"/><text x="24" y="40">标识　　　　重置　　导出</text><text x="24" y="75" class="note">总览 / 目标 / 对比　　 保存状态</text>
+ <text x="24" y="122" class="tag">年度目标看板　　　　 2027</text>
+ <rect x="22" y="143" width="306" height="43" rx="10" fill="#e4eee6"/><text x="38" y="171">① 宽松　　均衡　　精简</text>
+ <rect x="22" y="202" width="306" height="142" rx="12" fill="#e4eee6"/><text x="40" y="236" class="tag">② 年度结余</text>
+ <path class="bar" d="M44 267h134"/><text x="40" y="321">年收入　　　　年支出</text>
+ <rect x="22" y="364" width="306" height="169" class="card" rx="12"/><text x="40" y="401" class="tag">③ 月度预测</text>
+ <use href="#chart" transform="translate(42 429) scale(.53 .6)"/><text x="40" y="511" class="note">月份与读数</text>
+ <rect x="22" y="552" width="306" height="188" class="card" rx="12"/><text x="40" y="588" class="tag">④ 调整预算</text>
+ <use href="#slider" x="61" y="620"/><use href="#slider" x="61" y="662"/><use href="#slider" x="61" y="703"/>
+ <text class="tag" x="24" y="782">⑤ 目标 / 三张卡依次排列</text><text class="tag" x="24" y="827">⑥ 对比 / 表格按行折叠</text>
+</g>
+</svg>

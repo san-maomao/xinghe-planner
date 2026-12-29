@@ -1,0 +1,66 @@
+{
+  "time": "2026-12-29T22:07:20.335Z",
+  "status": "static server stopped, page still loaded",
+  "sliders": [
+    {
+      "category": "日常餐饮",
+      "budget": [
+        2700,
+        1400,
+        1000
+      ],
+      "net": "¥64,320",
+      "focus": {
+        "id": "slider-0",
+        "label": "INPUT",
+        "outline": "solid",
+        "visible": true
+      }
+    },
+    {
+      "category": "休闲出行",
+      "budget": [
+        2700,
+        1500,
+        1000
+      ],
+      "net": "¥63,120",
+      "focus": {
+        "id": "slider-1",
+        "label": "INPUT",
+        "outline": "solid",
+        "visible": true
+      }
+    },
+    {
+      "category": "购物杂项",
+      "budget": [
+        2700,
+        1500,
+        1100
+      ],
+      "net": "¥61,920",
+      "focus": {
+        "id": "slider-2",
+        "label": "INPUT",
+        "outline": "solid",
+        "visible": true
+      }
+    }
+  ],
+  "preview": [
+    "9",
+    1,
+    "−¥550"
+  ],
+  "pin": [
+    "9",
+    9,
+    "−¥550"
+  ],
+  "after": [
+    "9",
+    9,
+    "−¥550"
+  ]
+}

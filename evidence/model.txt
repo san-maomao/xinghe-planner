@@ -1,0 +1,15 @@
+$ node --version
+v24.21.0
+[exit 0]
+$ node evidence/verify_model.mjs
+PASS relaxed: 12 months, all monthly fields and three first-hit months[8,18,37]
+PASS balance: 12 months, all monthly fields and three first-hit months[6,12,25]
+PASS lean: 12 months, all monthly fields and three first-hit months[5,11,21]
+PASS edit: 12 months, all monthly fields and three first-hit months[6,13,29]
+PASS low: 12 months, all monthly fields and three first-hit months[4,7,15]
+PASS high: 12 months, all monthly fields and three first-hit months[null,null,null]
+PASS odd: 12 months, all monthly fields and three first-hit months[6,12,24]
+PASS alternate income (+123 CNY), zero fee, goals full, zero income
+PASS invalid inputs, malformed and stale storage
+PASS 250 deterministic budget cases / 3000 monthly conservation checks (seed 8513)
+[exit 0]

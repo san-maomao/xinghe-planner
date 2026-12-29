@@ -1,0 +1,6 @@
+$ python evidence/check_evidence.py
+PASS desktop: 4 PNG viewports, 5 DOM states, monthly dialog, keyboard, offline edit
+PASS mobile: 4 PNG viewports, 5 DOM states, monthly dialog, keyboard, offline edit
+PASS 22 widths, 29 focus stops, 36 goal rows, storage safeguards
+PASS 240 exported amounts, 137 HTTP 200 responses, 0 page errors, 0 external requests
+[exit 0]

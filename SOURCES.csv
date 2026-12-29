@@ -1,0 +1,64 @@
+﻿path,version,author,generation,bytes,sha256,rights
+README.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2828,340a7cecbbba69d181bcb54af770fc583ed2ef44071818dc8848f42d2d0eee07,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+RIGHTS.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2088,9de3f5ed07fa6c0d76b15c3700575a97fb965b961e4badf342ed7090e9763e1a,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/README.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,5486,b39475e5e937dbdc6e19e219c1f8637c7cbe7a3a2d16bac7ee7746d366f4d109,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/check_evidence.py,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,5293,be1e87d442de7e664bb80f45cd49babf544e46acf288396693edc2cf6e34c217,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/checked.txt,1.0,星禾题包制作方（AI 辅助）,在本机运行校验或本地静态服务的命令及原始输出,363,08a0b9ba894e541443e229738d3fb071c6f2161d8149c0f1bd1c15edd24e21b2,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/contrast.py,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,1871,c491ad9b43acaab7aa27bb29f90678386277223d0f9a7d8004771a939aa5c63e,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/contrast.txt,1.0,星禾题包制作方（AI 辅助）,在本机运行校验或本地静态服务的命令及原始输出,1227,e7f8a7176c0723a6c79f4f79f4813b48480e878748b8895a098293f6b90972eb,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/data.txt,1.0,星禾题包制作方（AI 辅助）,在本机运行校验或本地静态服务的命令及原始输出,1102,a0ab2f8aa7bb3209cd85f70c6714626f0e49ed3f74c7a3e4f0717aa1e612ea99,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/deficit.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,180257,3734cc811265c118e8accae01c854b4ab48fc1203a609d08920bc22ee4cfed9e,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-changed.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,177219,cb9caed21ce26f384794d1a6429f38eade5abcea2ed03beb9e2064963c2492c8,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-detail.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,162906,4c50d988355e39352eab16a5268127d9e5735bc1d19d4ce531e7d53d4c46e8f3,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-full.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,227825,a9736decbfea92b726b1e7862bda684f269446f6563fe34116aa2907268433fd,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-initial.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,180721,9d2cb835982eef4846c46d634ff1e79955f3cfc2c866e0e7c82dfbd8c1df2803,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-reload.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,176275,bed65cfbe311387909c4f1b8d20fec4fa9ae4d87020159575346bf491c1222c1,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop-reset.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,180903,4f0d0dccc0a23d26dc7deea43cbc67e0c7a4e45703390b8a6fc8e018b2eba39f,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/desktop.json,1.0,星禾题包制作方（AI 辅助）,自制页面的浏览器几何、交互或网络测量，已限定字段范围,24893,e782cdc085d5addb1df4e3ae5be6876597bce93d676b70afe7d796909a0d96cc,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/http.txt,1.0,星禾题包制作方（AI 辅助）,在本机运行校验或本地静态服务的命令及原始输出,9882,fa10fc54d6fd2e2b23ff02e8eeeec9a39070818958050503f53a83ac61130ee9,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/interactions.json,1.0,星禾题包制作方（AI 辅助）,自制页面的浏览器几何、交互或网络测量，已限定字段范围,28748,a3298d7ec67de23b2fb29fcc00940ae63261fca52b9382a4dab9e77cfb9db5d4,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-changed.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,75206,d73e17ff169eac7fe22e4cd2075e9c4ff3950890b8e8f77644b2a7b33e43f260,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-detail.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,43570,3cad82667489c0d0f988cef610535598227d80fa49121c5c8b491359a4cec583,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-full.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,182965,09fb8f2472b6e2b33c8ea8be657cca3c49555019d613c6bfaa5033ebd1ceb5a2,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-initial.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,77197,97c7ff00244a938945ce0919f210559c7882e7ad2aa56cbd84ec6342738da3fb,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-reload.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,75435,6c98132a89d671efd63c7188a798d4c00c2e432c49afa432929fa89753f221fe,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile-reset.png,1.0,星禾题包制作方（AI 辅助）,自制参考成品在指定视口的原始浏览器截图,77152,123f374f8b082596c75d74a0b1fcce8b122e4ef1de14cdec9419f500849ac2f8,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/mobile.json,1.0,星禾题包制作方（AI 辅助）,自制页面的浏览器几何、交互或网络测量，已限定字段范围,24689,f86063061b09f41cba0e2a491ada0ea9828dce1100aaaf59c1ebefac3627d358,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/model.txt,1.0,星禾题包制作方（AI 辅助）,在本机运行校验或本地静态服务的命令及原始输出,826,678026885c83817e4aafe370dc0c928e4c4761908290818428210084d5a32195,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/observer.js,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,3737,7fd2e56a18cde72ad0ac8020025dd0373dc0e9aacaa3aff5c90e48740ad07441,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/sample.csv,1.0,星禾题包制作方（AI 辅助）,使用自制看板导出均衡情景合成账单,2946,310bbe5fd8b05b7201b411440db37b453cccbcad91904340e8648c8bf4b774c7,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/sliders.json,1.0,星禾题包制作方（AI 辅助）,自制页面的浏览器几何、交互或网络测量，已限定字段范围,1070,7b045e78911cc938aef780fccc104603a04a01c5e5f402f9ce8fdf458f591045,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+evidence/verify_model.mjs,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,3875,0d8a694b371d22b9b222e62cc3395adabead75032f0611f253582cf675bd1f5a,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/assumptions.json,1.0,星禾题包制作方（AI 辅助）,本题独立设定的预算、权重、上限和模拟费,1264,40156744070cc031c2969909d787998d76637bc49c1aa146e8eb04d7322eab39,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/brand.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2181,41fd1ed8a28e7062b644105176170fcef4ac9e068e4946fc96907b745445995d,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/cashflow.csv,1.0,星禾题包制作方（AI 辅助）,按教学目标逐月构造的合成家庭流水，整数元,311,9e4e356fbf4e8c077a0f2b1fa3d7dcc8b4e638f4faeeaa11ee77fe38091738dc,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/desktop.png,1.0,星禾题包制作方（AI 辅助）,本题原创设计样机截图，选中 6 月；作为双端静态参考,181615,e0d26e98b3f159d75e438209e9aa1369633e73c8697079d4c9c001aa6f4d3818,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/mobile.png,1.0,星禾题包制作方（AI 辅助）,本题原创设计样机截图，选中 6 月；作为双端静态参考,77579,329712e5a0977d684d22135fbf7e6a5982f30043256eb7dd6ad441394509c319,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+inputs/wireframe.svg,1.0,星禾题包制作方（AI 辅助）,手工编排结构并用 SVG 基元绘制,4819,babf5bad843356500ef248579f5cbde7f05bdf8f150a7f4c79370cb6bffb6573,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/README.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2424,06896d3d4430673f2f042874bf495e784127d30bc78dfb2012fa877360031704,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/app.mjs,1.0,星禾题包制作方（AI 辅助）,本题新编原生 HTML、CSS 与 ES 模块,17923,241906f82fb84969b1e2202cfd9d24db2d46ba805642b1e091c1e71a437a8be8,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/art/mark.svg,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,367,5a34c8668ca755656a73ebe79e62a2cdc8f54816ca1ca842b16b4958365cecb0,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/art/reserve.svg,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,958,9db0be3c273c37b665f8b67e876e37c455a4167a7d3b29dae0beb1682734bf56,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/art/retire.svg,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,838,7076f1db49f0bb43b614e68eb2b20e61b57dccb6bbb029157e9f68290c37d623,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/art/study.svg,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,930,848d21d7a0c793849867d2dd164d99d0798a45cc7e9dfaa405f2d2dd123bb2df,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/art/terraces.svg,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,7159,4c4baff054f1e7768dfc421fbd06eda24ce1064900bf3da02f18c7ebc7ce8f8a,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/chart.mjs,1.0,星禾题包制作方（AI 辅助）,本题新编原生 HTML、CSS 与 ES 模块,3140,bfaacae682c848d36c363c483949e9827eb8f712415c0161232ecb3c09d0751a,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/data/assumptions.json,1.0,星禾题包制作方（AI 辅助）,复制题包 inputs 中的同名文件，字节相同,1264,40156744070cc031c2969909d787998d76637bc49c1aa146e8eb04d7322eab39,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/data/cashflow.csv,1.0,星禾题包制作方（AI 辅助）,复制题包 inputs 中的同名文件，字节相同,311,9e4e356fbf4e8c077a0f2b1fa3d7dcc8b4e638f4faeeaa11ee77fe38091738dc,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/icons.mjs,1.0,星禾题包制作方（AI 辅助）,原创矢量路径与几何构图，无外部素材,1266,ec8baa3c5d1a4babab57cd1bbb69a9148b07f5842352500780c731bc31461f8a,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/index.html,1.0,星禾题包制作方（AI 辅助）,本题新编原生 HTML、CSS 与 ES 模块,5163,4ae6274da30b5e9adbc3b7ce6c5d7c2e5543fce287035ac37961092d0b75bb9f,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/model.mjs,1.0,星禾题包制作方（AI 辅助）,本题新编原生 HTML、CSS 与 ES 模块,4887,ff1c9cb4c70f0664718e12758349cf806225e6cc42628fd146208e390444c5c1,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+reference/style.css,1.0,星禾题包制作方（AI 辅助）,本题新编原生 HTML、CSS 与 ES 模块,21720,90d37650d66c07bf3109b0dfb0aa49f33139f2a8e6b27da397d99b7f467c6751,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+rubric/README.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2531,aa8a1b32dd7cb336786073fb6c24132c5d8e066cf0c8ca51fccf2ba308f2a551,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+rubric/checklist.csv,1.0,星禾题包制作方（AI 辅助）,按需求拆分判据，使用真实浏览器、脚本及目视复核结果逐项填写,16770,b6e7c0b59e3e5dc72af059ef254e950a47a4d0ab5f489e164b77e071a02243ab,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+rubric/expected.json,1.0,星禾题包制作方（AI 辅助）,按题目规则运行独立 Python Decimal 算法后冻结,41625,c122b0cd1e104f3a7593437a15ca9624a3cc112e6516547d7f78b113c5c80201,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+task/01-brief.md,1.0,星禾题包制作方（AI 辅助）,为本题编写的模拟委托、规格与计算规则,3462,5d235a08bfa4715c0aa96b6ac52193c08cb1b8e9e586a76188381a36432104c7,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+task/02-spec.md,1.0,星禾题包制作方（AI 辅助）,为本题编写的模拟委托、规格与计算规则,3521,ba88047f65221f3f315f39fc712f7c955e4fb0ddd08a985bb2b19fb46de2b3c6,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+task/03-money.md,1.0,星禾题包制作方（AI 辅助）,为本题编写的模拟委托、规格与计算规则,3685,090403f1a09ae2a7db76484090b8554920319ad70af321a8799d46ce11f37b2c,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+uniqueness/README.md,1.0,星禾题包制作方（AI 辅助）,本题制作方独立编写的配套说明,2056,550bdcc4ec2bfa951793a9fafb9cb63296c183e0026c6ccd60c7e7bc39aba824,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+uniqueness/fingerprints.json,1.0,星禾题包制作方（AI 辅助）,从自制题面取 UTF-8 原文和 SHA-256,627,f864aa71a743a912eb8bdabd228d0b13e6ed8ece4effa857c98dc19b799370cb,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+uniqueness/query-1.png,1.0,星禾题包制作方（AI 辅助）,公开查询空结果的浏览器截图，无第三方作品，仅作核验,6683,1bd3b544c21f959d00bed58cd0641f405098d7bd0330df8d081e2044c013d662,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+uniqueness/query-2.png,1.0,星禾题包制作方（AI 辅助）,公开查询空结果的浏览器截图，无第三方作品，仅作核验,6683,1bd3b544c21f959d00bed58cd0641f405098d7bd0330df8d081e2044c013d662,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+uniqueness/search.json,1.0,星禾题包制作方（AI 辅助）,记录公开查询 URL、时间和返回数，不包含第三方任务内容,943,0161056cd8e653cd553563bd0e5bd001b2ccae14fc841c0ac92b65ede8388c0d,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+verify_data.py,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,5599,24f07673004b8ac61739c1bc4523228529af19c66ce1471d167963ddf241c065,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外
+verify_package.py,1.0,星禾题包制作方（AI 辅助）,围绕本题编写的可重复验证程序,2750,1002c4023583c308edcf9632ec734e7f719b4e287cd9a995b9e64c8455084bfa,依 RIGHTS.md 授权委托方训练、评测及改写加工，第三方权利除外

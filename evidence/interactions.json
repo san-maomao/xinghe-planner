@@ -1,0 +1,1637 @@
+{
+  "runUTC": "2026-12-29T22:02:32.727Z",
+  "widths": [
+    {
+      "width": 320,
+      "height": 844,
+      "client": 320,
+      "scroll": 320,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1243,
+        1459,
+        1675
+      ],
+      "panels": [
+        448,
+        833
+      ]
+    },
+    {
+      "width": 350,
+      "height": 844,
+      "client": 350,
+      "scroll": 350,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1243,
+        1459,
+        1675
+      ],
+      "panels": [
+        448,
+        833
+      ]
+    },
+    {
+      "width": 375,
+      "height": 844,
+      "client": 375,
+      "scroll": 375,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1262,
+        1478,
+        1694
+      ],
+      "panels": [
+        455,
+        846
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "scroll": 390,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1262,
+        1478,
+        1694
+      ],
+      "panels": [
+        455,
+        846
+      ]
+    },
+    {
+      "width": 412,
+      "height": 844,
+      "client": 412,
+      "scroll": 412,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1262,
+        1478,
+        1694
+      ],
+      "panels": [
+        455,
+        846
+      ]
+    },
+    {
+      "width": 465,
+      "height": 844,
+      "client": 465,
+      "scroll": 465,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1266,
+        1482,
+        1698
+      ],
+      "panels": [
+        459,
+        850
+      ]
+    },
+    {
+      "width": 500,
+      "height": 844,
+      "client": 500,
+      "scroll": 500,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1266,
+        1482,
+        1698
+      ],
+      "panels": [
+        459,
+        850
+      ]
+    },
+    {
+      "width": 650,
+      "height": 900,
+      "client": 650,
+      "scroll": 650,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1266,
+        1482,
+        1698
+      ],
+      "panels": [
+        459,
+        850
+      ]
+    },
+    {
+      "width": 651,
+      "height": 900,
+      "client": 651,
+      "scroll": 651,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1237,
+        1237,
+        1237
+      ],
+      "panels": [
+        370,
+        800
+      ]
+    },
+    {
+      "width": 700,
+      "height": 900,
+      "client": 685,
+      "scroll": 685,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1237,
+        1237,
+        1237
+      ],
+      "panels": [
+        370,
+        800
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "client": 753,
+      "scroll": 753,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1237,
+        1237,
+        1237
+      ],
+      "panels": [
+        370,
+        800
+      ]
+    },
+    {
+      "width": 780,
+      "height": 900,
+      "client": 765,
+      "scroll": 765,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1237,
+        1237,
+        1237
+      ],
+      "panels": [
+        370,
+        800
+      ]
+    },
+    {
+      "width": 781,
+      "height": 900,
+      "client": 766,
+      "scroll": 766,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1049,
+        1049,
+        1049
+      ],
+      "panels": [
+        338,
+        768
+      ]
+    },
+    {
+      "width": 820,
+      "height": 900,
+      "client": 805,
+      "scroll": 805,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1049,
+        1049,
+        1049
+      ],
+      "panels": [
+        338,
+        768
+      ]
+    },
+    {
+      "width": 930,
+      "height": 900,
+      "client": 915,
+      "scroll": 915,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        1049,
+        1049,
+        1049
+      ],
+      "panels": [
+        338,
+        768
+      ]
+    },
+    {
+      "width": 931,
+      "height": 900,
+      "client": 916,
+      "scroll": 916,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        831,
+        831,
+        831
+      ],
+      "panels": [
+        354,
+        354
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "client": 1009,
+      "scroll": 1009,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        831,
+        831,
+        831
+      ],
+      "panels": [
+        354,
+        354
+      ]
+    },
+    {
+      "width": 1076,
+      "height": 900,
+      "client": 1061,
+      "scroll": 1061,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        827,
+        827,
+        827
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    },
+    {
+      "width": 1200,
+      "height": 900,
+      "client": 1185,
+      "scroll": 1185,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        827,
+        827,
+        827
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    },
+    {
+      "width": 1261,
+      "height": 900,
+      "client": 1246,
+      "scroll": 1246,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        829,
+        829,
+        829
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "client": 1351,
+      "scroll": 1351,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        829,
+        829,
+        829
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "client": 1425,
+      "scroll": 1425,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        829,
+        829,
+        829
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    }
+  ],
+  "keyboard": [
+    {
+      "type": "A",
+      "id": null,
+      "label": "跳到规划内容",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "A",
+      "id": null,
+      "label": "星禾家庭财务规划室，回到顶部",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "A",
+      "id": null,
+      "label": "年度总览",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "A",
+      "id": null,
+      "label": "储蓄目标",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "A",
+      "id": null,
+      "label": "情景对比",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": "reset",
+      "label": "重置全部方案",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": "export",
+      "label": "导出当前方案明细 CSV",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "宽松",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "均衡",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "精简",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "查看计算说明",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "收支走势",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "累计结余",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": "table-open",
+      "label": "月度明细",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "1 月",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": "restore",
+      "label": "恢复预设",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "number-0",
+      "label": "日常餐饮金额（元）",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "slider-0",
+      "label": "",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "number-1",
+      "label": "休闲出行金额（元）",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "slider-1",
+      "label": "",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "number-2",
+      "label": "购物杂项金额（元）",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "INPUT",
+      "id": "slider-2",
+      "label": "",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "分配规则",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "查看应急金逐月明细",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "查看教育金逐月明细",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "查看养老储备逐月明细",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "使用宽松",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "使用精简",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    },
+    {
+      "type": "BUTTON",
+      "id": null,
+      "label": "计算说明",
+      "visibleFocus": true,
+      "outline": "solid",
+      "px": "2.66667px"
+    }
+  ],
+  "goals": [
+    {
+      "caption": "均衡情景，期初 ¥15,600，目标 ¥30,000。预计 2027 年 6 月达标（第 6 个月）。",
+      "rows": [
+        [
+          "1 月",
+          "¥3,441.37",
+          "¥19,041.37",
+          "¥10,958.63"
+        ],
+        [
+          "2 月",
+          "¥1,396.50",
+          "¥20,437.87",
+          "¥9,562.13"
+        ],
+        [
+          "3 月",
+          "¥2,668.31",
+          "¥23,106.18",
+          "¥6,893.82"
+        ],
+        [
+          "4 月",
+          "¥2,069.81",
+          "¥25,175.99",
+          "¥4,824.01"
+        ],
+        [
+          "5 月",
+          "¥3,396.48",
+          "¥28,572.47",
+          "¥1,427.53"
+        ],
+        [
+          "6 月",
+          "¥1,427.53",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "7 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "8 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "9 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "10 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "11 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ],
+        [
+          "12 月",
+          "¥0.00",
+          "¥30,000.00",
+          "¥0.00"
+        ]
+      ],
+      "focus": "close"
+    },
+    {
+      "caption": "均衡情景，期初 ¥22,400，目标 ¥60,000。预计 2027 年 12 月达标（第 12 个月）。",
+      "rows": [
+        [
+          "1 月",
+          "¥2,064.82",
+          "¥24,464.82",
+          "¥35,535.18"
+        ],
+        [
+          "2 月",
+          "¥837.90",
+          "¥25,302.72",
+          "¥34,697.28"
+        ],
+        [
+          "3 月",
+          "¥1,600.98",
+          "¥26,903.70",
+          "¥33,096.30"
+        ],
+        [
+          "4 月",
+          "¥1,241.88",
+          "¥28,145.58",
+          "¥31,854.42"
+        ],
+        [
+          "5 月",
+          "¥2,037.89",
+          "¥30,183.47",
+          "¥29,816.53"
+        ],
+        [
+          "6 月",
+          "¥4,956.47",
+          "¥35,139.94",
+          "¥24,860.06"
+        ],
+        [
+          "7 月",
+          "¥4,628.40",
+          "¥39,768.34",
+          "¥20,231.66"
+        ],
+        [
+          "8 月",
+          "¥2,992.49",
+          "¥42,760.83",
+          "¥17,239.17"
+        ],
+        [
+          "9 月",
+          "¥0.00",
+          "¥42,760.83",
+          "¥17,239.17"
+        ],
+        [
+          "10 月",
+          "¥4,476.77",
+          "¥47,237.60",
+          "¥12,762.40"
+        ],
+        [
+          "11 月",
+          "¥4,388.99",
+          "¥51,626.59",
+          "¥8,373.41"
+        ],
+        [
+          "12 月",
+          "¥8,373.41",
+          "¥60,000.00",
+          "¥0.00"
+        ]
+      ],
+      "focus": "close"
+    },
+    {
+      "caption": "均衡情景，期初 ¥35,000，目标 ¥120,000。预计 2029 年 1 月达标（第 25 个月）。",
+      "rows": [
+        [
+          "1 月",
+          "¥1,376.56",
+          "¥36,376.56",
+          "¥83,623.44"
+        ],
+        [
+          "2 月",
+          "¥558.60",
+          "¥36,935.16",
+          "¥83,064.84"
+        ],
+        [
+          "3 月",
+          "¥1,067.33",
+          "¥38,002.49",
+          "¥81,997.51"
+        ],
+        [
+          "4 月",
+          "¥827.93",
+          "¥38,830.42",
+          "¥81,169.58"
+        ],
+        [
+          "5 月",
+          "¥1,358.60",
+          "¥40,189.02",
+          "¥79,810.98"
+        ],
+        [
+          "6 月",
+          "¥1,596.00",
+          "¥41,785.02",
+          "¥78,214.98"
+        ],
+        [
+          "7 月",
+          "¥1,157.10",
+          "¥42,942.12",
+          "¥77,057.88"
+        ],
+        [
+          "8 月",
+          "¥748.13",
+          "¥43,690.25",
+          "¥76,309.75"
+        ],
+        [
+          "9 月",
+          "¥0.00",
+          "¥43,690.25",
+          "¥76,309.75"
+        ],
+        [
+          "10 月",
+          "¥1,119.20",
+          "¥44,809.45",
+          "¥75,190.55"
+        ],
+        [
+          "11 月",
+          "¥1,097.26",
+          "¥45,906.71",
+          "¥74,093.29"
+        ],
+        [
+          "12 月",
+          "¥2,449.46",
+          "¥48,356.17",
+          "¥71,643.83"
+        ]
+      ],
+      "focus": "close"
+    }
+  ],
+  "firstWrap": 12,
+  "home": 1,
+  "next": 2,
+  "end": 12,
+  "explanation": true,
+  "badText": 2600,
+  "blank": 2600,
+  "roundLow": 2700,
+  "roundHalf": 2800,
+  "escape": 2800,
+  "high": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "client": 1425,
+      "scroll": 1425,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        825,
+        825,
+        825
+      ],
+      "panels": [
+        368,
+        368
+      ]
+    },
+    "boxes": {
+      ".top": [
+        104.3,
+        -4,
+        1216,
+        74
+      ],
+      ".titlebar": [
+        104.3,
+        99.7,
+        1216,
+        41
+      ],
+      ".hero": [
+        104.3,
+        161.7,
+        1216,
+        184
+      ],
+      ".big-num": [
+        140.3,
+        218.8,
+        320.3,
+        60.6
+      ],
+      ".forecast": [
+        104.3,
+        367.7,
+        787.1,
+        385.1
+      ],
+      ".budget": [
+        912.5,
+        367.7,
+        407.9,
+        385.1
+      ],
+      "#plot": [
+        130,
+        468.3,
+        735.8,
+        176
+      ],
+      "#readout": [
+        130,
+        688.3,
+        735.8,
+        42.8
+      ],
+      ".goal": [
+        104.3,
+        824.8,
+        392,
+        213.2
+      ],
+      "#compare": [
+        104.3,
+        1065,
+        1216,
+        312.1
+      ]
+    },
+    "selected": "balance",
+    "months": 12,
+    "month": 1,
+    "view": "flow",
+    "budget": [
+      6800,
+      4800,
+      4300
+    ],
+    "numeric": [
+      "6,800",
+      "4,800",
+      "4,300"
+    ],
+    "labels": [
+      "日常餐饮",
+      "休闲出行",
+      "购物杂项"
+    ],
+    "values": {
+      "net": "−¥65,280",
+      "rate": "结余率 -25.8%",
+      "income": "¥253,500",
+      "spend": "¥318,780",
+      "average": "月均 −¥5,440",
+      "flex": "¥15,900",
+      "goal-count": "年内预计达标 0 / 3",
+      "insight": "与初始均衡方案相比，全年结余减少 ¥130,800。 12 个月收不抵支，9 月缺口最大，为 ¥11,450。 全年模拟划拨费 ¥0.00，年末待补缺口 ¥65,280。",
+      "storage": "本机已保存"
+    },
+    "balances": [
+      "¥15,600",
+      "¥22,400",
+      "¥35,000"
+    ],
+    "progress": [
+      "52",
+      "37.3",
+      "29.2"
+    ],
+    "estimates": [
+      "10 年内未达标",
+      "10 年内未达标",
+      "10 年内未达标"
+    ],
+    "monthly": [
+      "¥21,400",
+      "¥25,400",
+      "−¥4,000"
+    ],
+    "comparisons": [
+      [
+        "情景",
+        "每月预算",
+        "全年结余",
+        "应急金 · 年末",
+        "教育金 · 年末",
+        "养老储备 · 年末",
+        "选择"
+      ],
+      [
+        "宽松",
+        "¥6,700",
+        "¥45,120",
+        "¥30,000",
+        "¥44,005.67",
+        "¥44,001.50",
+        "使用宽松"
+      ],
+      [
+        "均衡",
+        "¥15,900",
+        "−¥65,280",
+        "¥15,600",
+        "¥22,400",
+        "¥35,000",
+        "当前情景"
+      ],
+      [
+        "精简",
+        "¥3,600",
+        "¥82,320",
+        "¥30,000",
+        "¥60,000",
+        "¥65,114.17",
+        "使用精简"
+      ]
+    ],
+    "store": {
+      "version": "1.0",
+      "year": 2027,
+      "plan": "balance",
+      "values": {
+        "relaxed": [
+          3200,
+          2000,
+          1500
+        ],
+        "balance": [
+          6800,
+          4800,
+          4300
+        ],
+        "lean": [
+          2100,
+          900,
+          600
+        ]
+      },
+      "month": 1,
+      "view": "flow"
+    },
+    "focus": {
+      "id": "slider-2",
+      "label": "INPUT",
+      "outline": "solid",
+      "visible": true
+    },
+    "logosLoaded": true,
+    "chart": {
+      "points": 14,
+      "lines": 2,
+      "names": "收入支出"
+    },
+    "dialog": null
+  },
+  "low": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "client": 1425,
+      "scroll": 1425,
+      "wide": [],
+      "pairs": [
+        false,
+        false,
+        false
+      ],
+      "bounds": [],
+      "goalY": [
+        829,
+        829,
+        829
+      ],
+      "panels": [
+        372,
+        372
+      ]
+    },
+    "boxes": {
+      ".top": [
+        104.3,
+        0,
+        1216,
+        74
+      ],
+      ".titlebar": [
+        104.3,
+        103.7,
+        1216,
+        41
+      ],
+      ".hero": [
+        104.3,
+        165.7,
+        1216,
+        184
+      ],
+      ".big-num": [
+        140.3,
+        222.8,
+        320.3,
+        60.6
+      ],
+      ".forecast": [
+        104.3,
+        371.7,
+        787.1,
+        385.1
+      ],
+      ".budget": [
+        912.5,
+        371.7,
+        407.9,
+        385.1
+      ],
+      "#plot": [
+        130,
+        472.3,
+        735.8,
+        176
+      ],
+      "#readout": [
+        130,
+        692.3,
+        735.8,
+        42.8
+      ],
+      ".goal": [
+        104.3,
+        828.8,
+        392,
+        213.2
+      ],
+      "#compare": [
+        104.3,
+        1069,
+        1216,
+        312.1
+      ]
+    },
+    "selected": "balance",
+    "months": 12,
+    "month": 1,
+    "view": "trend",
+    "budget": [
+      1200,
+      0,
+      0
+    ],
+    "numeric": [
+      "1,200",
+      "0",
+      "0"
+    ],
+    "labels": [
+      "日常餐饮",
+      "休闲出行",
+      "购物杂项"
+    ],
+    "values": {
+      "net": "¥111,120",
+      "rate": "结余率 43.8%",
+      "income": "¥253,500",
+      "spend": "¥142,380",
+      "average": "月均 ¥9,260",
+      "flex": "¥1,200",
+      "goal-count": "年内预计达标 2 / 3",
+      "insight": "与初始均衡方案相比，全年结余增加 ¥45,600。 各月收支均能平衡。 全年模拟划拨费 ¥277.83，年末待补缺口 ¥0。",
+      "storage": "本机已保存"
+    },
+    "balances": [
+      "¥30,000",
+      "¥60,000",
+      "¥93,842.17"
+    ],
+    "progress": [
+      "100",
+      "100",
+      "78.2"
+    ],
+    "estimates": [
+      "预计 2027 年 4 月达标",
+      "预计 2027 年 7 月达标",
+      "预计 2028 年 3 月达标"
+    ],
+    "monthly": [
+      "¥10,700",
+      "¥0",
+      "¥10,700"
+    ],
+    "comparisons": [
+      [
+        "情景",
+        "每月预算",
+        "全年结余",
+        "应急金 · 年末",
+        "教育金 · 年末",
+        "养老储备 · 年末",
+        "选择"
+      ],
+      [
+        "宽松",
+        "¥6,700",
+        "¥45,120",
+        "¥30,000",
+        "¥44,005.67",
+        "¥44,001.50",
+        "使用宽松"
+      ],
+      [
+        "均衡",
+        "¥1,200",
+        "¥111,120",
+        "¥30,000",
+        "¥60,000",
+        "¥93,842.17",
+        "当前情景"
+      ],
+      [
+        "精简",
+        "¥3,600",
+        "¥82,320",
+        "¥30,000",
+        "¥60,000",
+        "¥65,114.17",
+        "使用精简"
+      ]
+    ],
+    "store": {
+      "version": "1.0",
+      "year": 2027,
+      "plan": "balance",
+      "values": {
+        "relaxed": [
+          3200,
+          2000,
+          1500
+        ],
+        "balance": [
+          1200,
+          0,
+          0
+        ],
+        "lean": [
+          2100,
+          900,
+          600
+        ]
+      },
+      "month": 1,
+      "view": "trend"
+    },
+    "focus": {
+      "id": "slider-2",
+      "label": "INPUT",
+      "outline": "solid",
+      "visible": true
+    },
+    "logosLoaded": true,
+    "chart": {
+      "points": 13,
+      "lines": 1,
+      "names": "累计结余"
+    },
+    "dialog": null
+  },
+  "editedRelaxed": "¥43,920",
+  "singleRestore": "¥65,520",
+  "independent": "¥43,920",
+  "exportCheck": {
+    "file": "星禾-2027-均衡-月度明细.csv",
+    "lineCount": 13,
+    "hasBOM": true,
+    "feeCheck": true
+  },
+  "broken": [
+    "存档异常",
+    "¥65,520"
+  ],
+  "scoped": {
+    "unrelatedKept": true,
+    "appCleared": true
+  },
+  "denied": [
+    "未能保存",
+    "¥82,320"
+  ],
+  "network": {
+    "consoleAndPageErrors": 0,
+    "warnings": 0,
+    "httpRequests": 54,
+    "externalRequests": 0,
+    "httpResponses": [
+      {
+        "status": 200,
+        "resource": "/"
+      },
+      {
+        "status": 200,
+        "resource": "/style.css"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/app.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/model.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/chart.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/icons.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/data/cashflow.csv"
+      },
+      {
+        "status": 200,
+        "resource": "/data/assumptions.json"
+      },
+      {
+        "status": 200,
+        "resource": "/art/terraces.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/reserve.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/study.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/retire.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/"
+      },
+      {
+        "status": 200,
+        "resource": "/style.css"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/app.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/model.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/icons.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/chart.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/data/cashflow.csv"
+      },
+      {
+        "status": 200,
+        "resource": "/data/assumptions.json"
+      },
+      {
+        "status": 200,
+        "resource": "/art/terraces.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/study.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/reserve.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/retire.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/"
+      },
+      {
+        "status": 200,
+        "resource": "/style.css"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/app.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/model.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/chart.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/icons.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/data/cashflow.csv"
+      },
+      {
+        "status": 200,
+        "resource": "/data/assumptions.json"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/terraces.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/reserve.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/retire.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/study.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/"
+      },
+      {
+        "status": 200,
+        "resource": "/style.css"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/app.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/icons.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/model.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/chart.mjs"
+      },
+      {
+        "status": 200,
+        "resource": "/data/cashflow.csv"
+      },
+      {
+        "status": 200,
+        "resource": "/data/assumptions.json"
+      },
+      {
+        "status": 200,
+        "resource": "/art/mark.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/terraces.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/reserve.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/study.svg"
+      },
+      {
+        "status": 200,
+        "resource": "/art/retire.svg"
+      }
+    ],
+    "failedRequests": 0
+  }
+}

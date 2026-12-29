@@ -1,0 +1,24 @@
+$ python evidence/contrast.py
+Body on card         #172e2b/#ffffff  14.36:1  min=4.5:1
+Title on page        #172e2b/#f6f7f3  13.35:1  min=4.5:1
+Caption on page      #536862/#f6f7f3  5.54:1  min=4.5:1
+Readout label        #536862/#f4f7f3  5.52:1  min=4.5:1
+Goal tag             #49655c/#f2f5f2  5.79:1  min=4.5:1
+Annual amount        #114f41/#e7f1e7  8.17:1  min=4.5:1
+Annual average       #435f53/#e7f1e7  6.04:1  min=4.5:1
+Rate badge           #095447/#cee7d6  6.76:1  min=4.5:1
+Scenario button      #ffffff/#116859  6.67:1  min=4.5:1
+Inactive choice      #4a5b55/#e9ede8  6.08:1  min=4.5:1
+Current month        #0e6152/#dcefe6  6.15:1  min=4.5:1
+Axis text            #50635e/#ffffff  6.39:1  min=4.5:1
+Deficit              #a23623/#e7f1e7  5.87:1  min=4.5:1
+Links                #116859/#f6f7f3  6.20:1  min=4.5:1
+Income line          #137b67/#ffffff  5.18:1  min=3:1
+Expense line         #b55d1a/#ffffff  4.62:1  min=3:1
+Reserve bar          #18816a/#ecf0ec  4.16:1  min=3:1
+Education bar        #af621d/#ecf0ec  3.98:1  min=3:1
+Retirement bar       #457b9d/#ecf0ec  3.99:1  min=3:1
+Slider               #21836d/#e3ebe6  3.82:1  min=3:1
+Focus                #2464ae/#ffffff  5.98:1  min=3:1
+PASS sampled tokens: 21
+[exit 0]

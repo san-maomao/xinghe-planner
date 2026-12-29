@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8f4">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>年度目标看板 · 星禾家庭财务规划室</title>
+<link rel="icon" href="./art/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body id="overview">
+<a href="#main" class="skip">跳到规划内容</a>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#overview" aria-label="星禾家庭财务规划室，回到顶部"><img src="./art/mark.svg" width="40" height="40" alt=""><strong>星禾</strong><span>家庭财务规划室</span></a>
+  <nav aria-label="看板导航"><a href="#overview" aria-current="location">年度总览</a><a href="#goals">储蓄目标</a><a href="#compare">情景对比</a></nav>
+  <div class="tools">
+    <span class="status" role="status" id="storage"></span>
+    <button class="btn" id="reset" aria-label="重置全部方案"><span data-icon="undo"></span>重置</button>
+    <button class="btn primary" id="export" aria-label="导出当前方案明细 CSV"><span data-icon="download"></span>导出<span class="extra-text">明细</span></button>
+  </div>
+ </div>
+</header>
+<div class="wrap" id="loading" role="status">正在读取本机样例… 请用 README 中的静态服务地址打开。</div>
+<noscript>本看板需要启用 JavaScript 才能计算。</noscript>
+<main id="main" class="wrap" tabindex="-1" hidden>
+ <section class="titlebar" aria-labelledby="main-title">
+  <div class="title"><h1 id="main-title">年度目标看板</h1><span class="year"><span data-icon="calendar"></span><span id="year"></span></span></div>
+  <div class="plans"><span id="plan-label">预算情景</span><div class="seg" id="plans" role="group" aria-labelledby="plan-label"></div></div>
+ </section>
+ <section class="hero" aria-label="年度总览">
+  <div class="big-kpi">
+   <h2><span id="net-title">预计全年结余</span><button class="iconbtn" data-open="math" aria-label="查看计算说明"><span data-icon="info"></span></button></h2>
+   <div class="big-num money" id="net"></div>
+   <div class="tagline"><span class="pill" id="rate"></span><span id="average"></span></div>
+  </div>
+  <dl class="mini-kpis">
+   <div><dt><span class="disc" data-icon="in"></span>全年收入</dt><dd class="money" id="income"></dd></div>
+   <div><dt><span class="disc" data-icon="out"></span>全年支出</dt><dd class="money" id="spend"></dd></div>
+  </dl>
+ </section>
+ <div class="duo">
+  <section class="panel forecast" aria-labelledby="forecast-title">
+   <div class="section-title">
+    <h2 id="forecast-title">月度现金流</h2>
+    <div class="seg small" id="views" role="group" aria-label="现金流图表">
+     <button data-view="flow">收支走势</button><button data-view="trend">累计结余</button>
+    </div>
+   </div>
+   <div class="under"><div id="legend"></div><button class="textbtn" data-open="months" id="table-open">月度明细<span data-icon="next"></span></button></div>
+   <div id="plot" aria-hidden="true"></div>
+   <div class="months" id="months" aria-label="选择月份，可用方向键" role="group"></div>
+   <div id="readout" aria-live="polite" aria-atomic="true"></div>
+  </section>
+  <section class="panel budget" aria-labelledby="budget-title">
+   <div class="section-title">
+    <h2 id="budget-title">每月预算</h2>
+    <button class="textbtn" id="restore"><span data-icon="undo"></span>恢复预设</button>
+   </div>
+   <div class="controls" id="controls"></div>
+   <div class="subtotal"><span>可调支出合计</span><strong class="money" id="flex"></strong></div>
+  </section>
+ </div>
+ <section id="goals" class="block" aria-labelledby="goal-title">
+  <div class="headline">
+   <h2 id="goal-title">储蓄目标</h2>
+   <span class="caption" id="goal-count"></span>
+   <button data-open="math" class="textbtn"><span data-icon="info"></span>分配规则</button>
+  </div>
+  <div id="cards"></div>
+ </section>
+ <section id="compare" class="block" aria-labelledby="compare-title">
+  <div class="headline"><h2 id="compare-title">情景对比</h2><span class="caption">每个情景独立保留修改</span></div>
+  <div id="comparison" class="panel"></div>
+  <p id="insight"></p>
+ </section>
+ <footer><span><span data-icon="shield"></span>合成家庭数据，仅供教学演示。方案仅保存在本浏览器。</span><button class="textbtn" data-open="math">计算说明<span data-icon="next"></span></button></footer>
+ <div class="sr" aria-live="polite" id="announce"></div>
+</main>
+<dialog id="modal" aria-labelledby="dialog-title">
+ <div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="iconbtn" id="close" aria-label="关闭弹窗"><span data-icon="x"></span></button></div>
+ <div id="dialog-body"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

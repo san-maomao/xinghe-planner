@@ -1,0 +1,17 @@
+$ python --version
+Python 3.12.10
+[exit 0]
+$ python verify_data.py
+cashflow.csv sha256=9e4e356fbf4e8c077a0f2b1fa3d7dcc8b4e638f4faeeaa11ee77fe38091738dc bytes=311
+assumptions.json sha256=40156744070cc031c2969909d787998d76637bc49c1aa146e8eb04d7322eab39 bytes=1264
+CSV: 12 data rows x 5 columns | input: CNY | results: fen (1/100 CNY) | duration: months
+income/housing/essentials/one_off CNY: (253500, 62400, 47450, 18130)
+relaxed: annual_net=4512000 fee=11283 end=[3000000, 4400567, 4400150] eta=[8, 18, 37]
+balance: annual_net=6552000 fee=16383 end=[3000000, 6000000, 4835617] eta=[6, 12, 25]
+lean: annual_net=8232000 fee=20583 end=[3000000, 6000000, 6511417] eta=[5, 11, 21]
+edit: annual_net=5952000 fee=14883 end=[3000000, 5549687, 4687430] eta=[6, 13, 29]
+low: annual_net=11112000 fee=27783 end=[3000000, 6000000, 9384217] eta=[4, 7, 15]
+high: annual_net=-6528000 fee=0 end=[1560000, 2240000, 3500000] eta=[None, None, None]
+odd: annual_net=6912000 fee=17283 end=[3000000, 6000000, 5194717] eta=[6, 12, 24]
+PASS: input copies / totals / 7 x 12 monthly results / 120-month cap / conservation
+[exit 0]

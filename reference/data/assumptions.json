@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "year": 2027,
+  "currency": "CNY",
+  "feeBps": 25,
+  "horizonMonths": 120,
+  "step": 100,
+  "defaultPlan": "balance",
+  "categories": [
+    {
+      "id": "food",
+      "name": "日常餐饮",
+      "min": 1200,
+      "max": 6800
+    },
+    {
+      "id": "leisure",
+      "name": "休闲出行",
+      "min": 0,
+      "max": 4800
+    },
+    {
+      "id": "shopping",
+      "name": "购物杂项",
+      "min": 0,
+      "max": 4300
+    }
+  ],
+  "plans": [
+    {
+      "id": "relaxed",
+      "name": "宽松",
+      "budget": [
+        3200,
+        2000,
+        1500
+      ]
+    },
+    {
+      "id": "balance",
+      "name": "均衡",
+      "budget": [
+        2600,
+        1400,
+        1000
+      ]
+    },
+    {
+      "id": "lean",
+      "name": "精简",
+      "budget": [
+        2100,
+        900,
+        600
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "reserve",
+      "name": "应急金",
+      "opening": 15600,
+      "target": 30000,
+      "weight": 50
+    },
+    {
+      "id": "study",
+      "name": "教育金",
+      "opening": 22400,
+      "target": 60000,
+      "weight": 30
+    },
+    {
+      "id": "retire",
+      "name": "养老储备",
+      "opening": 35000,
+      "target": 120000,
+      "weight": 20
+    }
+  ]
+}
